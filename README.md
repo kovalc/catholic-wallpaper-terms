@@ -33,5 +33,6 @@ We may update these terms from time to time. The "Last updated" date above shows
 ## Contact
 
 Koval Apps
-[support@kovalapps.com](mailto:support@kovalapps.com)
-[kovalapps.com](https://kovalapps.com)
+
+- Email: [support@kovalapps.com](mailto:support@kovalapps.com)
+- Website: [kovalapps.com](https://kovalapps.com)
